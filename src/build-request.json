@@ -1,0 +1,76 @@
+{
+  "kind": "build_request",
+  "title": "Implement emotion-specific quotes and unique guidance steps for each emotion type",
+  "projectName": "Mindful Support",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "text": "Modify the backend emotion analysis response to include emotion-specific inspirational or supportive quotes that change based on the detected emotion type (anxiety, sadness, nervousness, stress, neutral)",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "yes generate different quote, when they express different emotion"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each emotion type (anxiety, sadness, nervousness, stress, neutral) returns a distinct, contextually appropriate quote",
+        "Quotes are empathetic and supportive in tone",
+        "The quote is included in the backend response structure"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Generate unique personalized guidance steps in the backend for each emotion type, ensuring anxiety steps differ from sadness steps, nervousness steps differ from stress steps, etc.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "The personalized steps should be different for each emotion"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each emotion type has its own set of actionable guidance steps",
+        "Steps are specifically tailored to help with that particular emotion (e.g., breathing exercises for anxiety, self-compassion for sadness)",
+        "No two emotion types share identical step sets"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Update the SupportResultsPage to display the emotion-specific quote prominently in the UI, separate from the guidance steps",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "yes generate different quote, when they express different emotion"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The quote appears in a visually distinct section on the results page",
+        "The quote updates correctly based on the detected emotion",
+        "The quote styling aligns with the calming design system"
+      ]
+    }
+  ],
+  "constraints": [
+    "Maintain the single-actor backend architecture with all logic in backend/main.mo",
+    "Preserve the existing emotion detection keyword matching system",
+    "Keep the calming, empathetic tone consistent across all quotes and steps"
+  ],
+  "nonGoals": [
+    "Adding new emotion categories beyond the existing five types",
+    "Implementing user customization of quotes or steps",
+    "Creating a quote rotation or randomization system"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

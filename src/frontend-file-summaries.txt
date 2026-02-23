@@ -1,0 +1,9 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up TanStack Router with routes for the homepage and support results page, wrapped in a Layout component.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component that provides consistent structure with an Outlet for page content and a footer with attribution and branding.",
+  "frontend/src/pages/HomePage.tsx": "Homepage component featuring a welcoming hero section with emotion input textarea, feature cards highlighting app benefits, and a prominent \"Get Support\" button that navigates to results.",
+  "frontend/src/pages/SupportResultsPage.tsx": "Support results page that displays structured emotion guidance including a visually distinct inspirational quote section, personalized steps specific to each emotion type, and empathetic messaging based on the backend's EmotionGuidance response.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hook with proper TypeScript typing that handles the mutation for processing emotion input and returns structured EmotionGuidance data from the backend actor.",
+  "frontend/src/index.css": "Global styles implementing a calming mental health design system with soft blues, gentle greens, and teal accents in OKLCH color space for both light and dark modes, plus enhanced typography for readability.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with calming color tokens, custom spacing, soft shadows, Inter font family, and smooth animations to support the mental health app aesthetic."
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Implement emotion-specific quotes and unique guidance steps for each emotion type",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "summary": "Display emotion-specific inspirational quote prominently in the UI, separate from guidance steps",
+      "acceptanceCriteria": [
+        "The quote appears in a visually distinct section on the results page",
+        "The quote updates correctly based on the detected emotion",
+        "The quote styling aligns with the calming design system"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/SupportResultsPage.tsx",
+          "operation": "modify",
+          "description": "Add a dedicated quote display section that extracts the inspirationalQuote field from the EmotionGuidance response and renders it in a visually distinct card or callout component, positioned prominently above or separate from the personalized steps section. Style the quote section using the calming OKLCH color palette (soft blues, teals, lavenders) with appropriate padding, borders, and typography to differentiate it from guidance steps. Ensure the quote updates dynamically when the emotion type changes."
+        }
+      ]
+    }
+  ]
+}

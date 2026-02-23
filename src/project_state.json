@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Mental health support app that helps users manage emotions and wellbeing through empathetic interaction, calming guidance, and detailed support resources",
+  "architectural_notes": [
+    "App focuses on emotional support and mental health guidance",
+    "System should analyze user emotions from text input",
+    "Separate detailed support page accessible via 'Get Support' button",
+    "UI should be welcoming and calming to appeal to users seeking help",
+    "Quote generation should be emotion-specific and varied",
+    "Guidance steps must be tailored to each distinct emotional state"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-homepage-with-an-input-interface-where-users-can-describe-how-they-are-feeling-or-what-emotions-they-are-experiencing-with-a-prominent-call-to-action-button-labeled-get-support",
+      "title": "Create a homepage with an input interface where users can describe how they are feeling or what emotions they are experiencing, with a prominent call-to-action button labeled 'Get Support'",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-dedicated-support-results-page-that-displays-after-clicking-get-support-showing-detailed-problem-analysis-emotion-breakdown-personalized-guidance-steps-and-reassuring-messaging-in-an-engaging-and-visually-appealing-layout",
+      "title": "Create a dedicated support results page that displays after clicking 'Get Support', showing detailed problem analysis, emotion breakdown, personalized guidance steps, and reassuring messaging in an engaging and visually appealing layout",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-calming-professional-visual-design-system-with-soothing-colors-gentle-typography-and-thoughtful-spacing-that-creates-a-safe-welcoming-environment-for-mental-health-support",
+      "title": "Apply a calming, professional visual design system with soothing colors, gentle typography, and thoughtful spacing that creates a safe, welcoming environment for mental health support",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-supportresultspage-to-display-the-emotion-specific-quote-prominently-in-the-ui-separate-from-the-guidance-steps",
+      "title": "Update the SupportResultsPage to display the emotion-specific quote prominently in the UI, separate from the guidance steps",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Emotion recognition and empathetic response system",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Anxiety and nervousness calming guidance with actionable steps",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Detailed support page with problem analysis and solutions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Compassionate messaging with reassuring language",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Implement backend emotion analysis that processes user input describing their emotional state (e.g., nervousness, anxiety, sadness) and categorizes the emotion type",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Generate personalized, empathetic responses with compassionate language that validates the user's feelings and reassures them that it is okay to feel the way they do",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Provide actionable, step-by-step guidance specific to each emotional state, with particular focus on calming techniques for anxiety and nervousness",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Store user emotion entries and support sessions in the backend to enable tracking emotional patterns and wellbeing over time",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Generate emotion-specific quotes that change based on detected emotional state",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Customize personalized guidance steps to be unique for each different emotion type",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Modify the backend emotion analysis response to include emotion-specific inspirational or supportive quotes that change based on the detected emotion type (anxiety, sadness, nervousness, stress, neutral)",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Generate unique personalized guidance steps in the backend for each emotion type, ensuring anxiety steps differ from sadness steps, nervousness steps differ from stress steps, etc.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Mental Health Support App",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
